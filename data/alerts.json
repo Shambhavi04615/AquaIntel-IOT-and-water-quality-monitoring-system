@@ -1,0 +1,236 @@
+[
+  {
+    "timestamp": "2026-04-21 14:16:21",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 166.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:16:21",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 209.0,
+    "message": "Turbidity rising \u2014 predicted to reach 209.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:16:57",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 383.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:16:57",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 572.0,
+    "message": "Turbidity rising \u2014 predicted to reach 572.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:17:32",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 366.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:17:32",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 363.0,
+    "message": "Turbidity rising \u2014 predicted to reach 363.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:18:07",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 380.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:18:07",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 394.0,
+    "message": "Turbidity rising \u2014 predicted to reach 394.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:18:42",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 209.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-21 14:18:42",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 38.0,
+    "message": "Turbidity rising \u2014 predicted to reach 38.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-22 18:01:54",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 371.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-22 18:01:54",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 391.0,
+    "message": "Turbidity rising \u2014 predicted to reach 391.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-22 18:02:28",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 371.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-22 18:02:28",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 391.0,
+    "message": "Turbidity rising \u2014 predicted to reach 391.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-22 18:03:02",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 209.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-22 18:03:02",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 235.0,
+    "message": "Turbidity rising \u2014 predicted to reach 235.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-04-22 18:07:13",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 6.0,
+    "message": "Turbidity rising \u2014 predicted to reach 6.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:22:13",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 1000.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:22:13",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 0.55,
+    "message": "pH too low (0.6) \u2014 acidic water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:22:13",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 1000.0,
+    "message": "Turbidity rising \u2014 predicted to reach 1000.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:22:48",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 1000.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:22:48",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 0.55,
+    "message": "pH too low (0.6) \u2014 acidic water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:22:48",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 1000.0,
+    "message": "Turbidity rising \u2014 predicted to reach 1000.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:23:22",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 1000.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:23:22",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 0.55,
+    "message": "pH too low (0.6) \u2014 acidic water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-05-21 16:23:22",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 1000.0,
+    "message": "Turbidity rising \u2014 predicted to reach 1000.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  }
+]

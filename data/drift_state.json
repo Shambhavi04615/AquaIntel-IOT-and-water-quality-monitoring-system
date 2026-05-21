@@ -1,0 +1,30 @@
+{
+  "turbidity": {
+    "S_high": 282462.285,
+    "S_low": 0,
+    "baseline": 83.5658,
+    "std": 104.0065,
+    "drift_since": "2026-05-18 19:19"
+  },
+  "ph": {
+    "S_high": 0,
+    "S_low": 1505.2,
+    "baseline": 7.0,
+    "std": 0.0,
+    "drift_since": "2026-05-21 16:25"
+  },
+  "tds": {
+    "S_high": 0,
+    "S_low": 123169.0,
+    "baseline": 300.0,
+    "std": 0.0,
+    "drift_since": "2026-05-21 16:25"
+  },
+  "temperature": {
+    "S_high": 0,
+    "S_low": 0,
+    "baseline": 25.0,
+    "std": 0.0,
+    "drift_since": null
+  }
+}
