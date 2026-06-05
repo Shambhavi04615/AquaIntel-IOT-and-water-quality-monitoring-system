@@ -184,7 +184,7 @@ with st.sidebar:
             <span style="color:white;font-size:22px;">💧</span>
         </div>
         <div>
-            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaGuard</div>
+            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaIntel</div>
             <div style="font-size:0.7rem;color:#4FB3D9;">Smart Water Monitoring</div>
         </div>
     </div>
@@ -240,12 +240,7 @@ st.markdown("""
 # Top image placeholder
 col_img_top, _ = st.columns([1, 2])
 with col_img_top:
-    st.markdown("""
-    <div class="img-placeholder">
-        🖼️ <strong>ML workflow graphic</strong><br>
-        <small>Replace with your image (e.g., model architecture)</small>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/ml_workflow.png", use_container_width=True)
 st.divider()
 
 # ThingSpeak check
@@ -337,12 +332,7 @@ for idx, (param, passed) in enumerate(flags):
         """, unsafe_allow_html=True)
 
 # Image placeholder for WHO checks
-st.markdown("""
-<div class="img-placeholder" style="margin-top: 0.5rem;">
-    🖼️ <strong>WHO parameter infographic</strong><br>
-    <small>Replace with your image (e.g., safety threshold chart)</small>
-</div>
-""", unsafe_allow_html=True)
+st.image("assets/who_parameters.png", use_container_width=True)
 
 st.divider()
 
@@ -418,12 +408,7 @@ st.markdown(f"""
 """, unsafe_allow_html=True)
 
 # Image placeholder for pollution
-st.markdown("""
-<div class="img-placeholder" style="margin-top: 0.5rem;">
-    🖼️ <strong>Pollution source graphic</strong><br>
-    <small>Replace with your image (e.g., contamination pathway)</small>
-</div>
-""", unsafe_allow_html=True)
+st.image("assets/pollution_sources.png", use_container_width=True)
 
 st.divider()
 

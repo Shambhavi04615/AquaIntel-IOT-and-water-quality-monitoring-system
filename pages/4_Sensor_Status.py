@@ -226,7 +226,7 @@ with st.sidebar:
             <span style="color:white;font-size:22px;">💧</span>
         </div>
         <div>
-            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaGuard</div>
+            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaIntel</div>
             <div style="font-size:0.7rem;color:#4FB3D9;">Smart Water Monitoring</div>
         </div>
     </div>
@@ -282,12 +282,7 @@ st.markdown("""
 # Top image placeholder
 col_img_top, _ = st.columns([1, 2])
 with col_img_top:
-    st.markdown("""
-    <div class="img-placeholder">
-        🖼️ <strong>Sensor network graphic</strong><br>
-        <small>Replace with your image (e.g., IoT sensor diagram)</small>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/sensor_network.png", use_container_width=True)
 st.divider()
 
 # ThingSpeak check
@@ -388,12 +383,7 @@ for idx, (key, (icon, label, unit, limit)) in enumerate(sensor_items):
 st.caption("\\* Default value — no sensor connected for this parameter")
 
 # Image placeholder after sensors
-st.markdown("""
-<div class="img-placeholder" style="margin-top: 0.5rem;">
-    🖼️ <strong>Sensor placement diagram</strong><br>
-    <small>Replace with your image (e.g., physical sensor locations)</small>
-</div>
-""", unsafe_allow_html=True)
+st.image("assets/sensor_placement.png", use_container_width=True)
 
 st.divider()
 
@@ -453,12 +443,7 @@ st.info(
 )
 
 # Bottom image placeholder
-st.markdown("""
-<div class="img-placeholder" style="margin-top: 1rem;">
-    🖼️ <strong>IoT architecture graphic</strong><br>
-    <small>Replace with your image (e.g., data flow diagram)</small>
-</div>
-""", unsafe_allow_html=True)
+st.image("assets/iot_architecture.png", use_container_width=True)
 
 st.divider()
 

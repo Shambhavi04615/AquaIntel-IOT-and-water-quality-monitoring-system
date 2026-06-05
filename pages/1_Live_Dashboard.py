@@ -197,7 +197,7 @@ with st.sidebar:
             <span style="color:white;font-size:22px;">💧</span>
         </div>
         <div>
-            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaGuard</div>
+            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaIntel</div>
             <div style="font-size:0.7rem;color:#4FB3D9;">Smart Water Monitoring</div>
         </div>
     </div>
@@ -240,14 +240,7 @@ with col_h1:
     """, unsafe_allow_html=True)
 with col_h2:
     # ── HERO IMAGE SLOT ── replace src with your actual image URL or st.image() below
-    st.markdown("""
-    <div class="img-placeholder" style="padding:0.8rem;">
-        🖼️ <strong>Dashboard Hero</strong><br>
-        <small>Replace with your image</small>
-    </div>
-    """, unsafe_allow_html=True)
-    # TO USE YOUR OWN IMAGE: delete the markdown above and uncomment below:
-    # st.image("assets/dashboard_hero.png", use_container_width=True)
+    st.image("assets/dashboard_hero.png", use_container_width=True)
 
 st.divider()
 
@@ -368,15 +361,8 @@ with col_prog:
 
 with col_img:
     # ── WQI IMAGE SLOT ── replace with your image
-    st.markdown("""
-    <div class="img-placeholder">
-        🖼️ <strong>WQI Graphic</strong><br>
-        <small>e.g. water quality scale infographic</small><br>
-        <small>Replace with your image</small>
-    </div>
-    """, unsafe_allow_html=True)
     # TO USE YOUR OWN IMAGE: delete the markdown above and uncomment:
-    # st.image("assets/wqi_scale.png", use_container_width=True)
+    st.image("assets/wqi_scale.png", use_container_width=True)
 
 st.divider()
 
@@ -477,15 +463,8 @@ with col_anom:
 
 with col_anom_img:
     # ── ANOMALY IMAGE SLOT ──
-    st.markdown("""
-    <div class="img-placeholder">
-        🖼️ <strong>Anomaly Chart</strong><br>
-        <small>e.g. normal vs anomaly scatter plot</small><br>
-        <small>Replace with your image</small>
-    </div>
-    """, unsafe_allow_html=True)
     # TO USE YOUR OWN IMAGE: delete the markdown above and uncomment:
-    # st.image("assets/anomaly_chart.png", use_container_width=True)
+    st.image("assets/anomaly_chart.png", use_container_width=True)
 
 st.divider()
 

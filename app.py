@@ -118,7 +118,7 @@ with st.sidebar:
                 <span style="color:white;font-size:22px;">💧</span>
             </div>
             <div>
-                <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaGuard</div>
+                <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaIntel</div>
                 <div style="font-size:0.7rem;color:#4FB3D9;">Smart Water Monitoring</div>
             </div>
         </div>

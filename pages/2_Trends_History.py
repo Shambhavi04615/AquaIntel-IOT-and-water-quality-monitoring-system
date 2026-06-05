@@ -213,7 +213,7 @@ with st.sidebar:
             <span style="color:white;font-size:22px;">💧</span>
         </div>
         <div>
-            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaGuard</div>
+            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaIntel</div>
             <div style="font-size:0.7rem;color:#4FB3D9;">Smart Water Monitoring</div>
         </div>
     </div>
@@ -269,12 +269,7 @@ st.markdown("""
 # Top image placeholder
 col_img_top, _ = st.columns([1, 2])
 with col_img_top:
-    st.markdown("""
-    <div class="img-placeholder">
-        🖼️ <strong>Trends overview graphic</strong><br>
-        <small>Replace with your image (e.g., time series illustration)</small>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/trends_hero.png", use_container_width=True)
 st.divider()
 
 # ThingSpeak check
@@ -360,48 +355,28 @@ with tab1:
     st.markdown('<div class="chart-title">📉 Turbidity (NTU) — safe limit: 5 NTU</div>', unsafe_allow_html=True)
     st.line_chart(df.set_index("time")["turbidity"], height=300, use_container_width=True)
     st.markdown('</div>', unsafe_allow_html=True)
-    st.markdown("""
-    <div class="img-placeholder" style="margin-top: 0.5rem;">
-        🖼️ <strong>Turbidity trend graphic</strong><br>
-        <small>Replace with your image (e.g., annotated trend)</small>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/trend_turbidity.png", use_container_width=True)
 
 with tab2:
     st.markdown('<div class="chart-container">', unsafe_allow_html=True)
     st.markdown('<div class="chart-title">🧪 pH Value — safe range: 6.5 – 8.5</div>', unsafe_allow_html=True)
     st.line_chart(df.set_index("time")["ph"], height=300, use_container_width=True)
     st.markdown('</div>', unsafe_allow_html=True)
-    st.markdown("""
-    <div class="img-placeholder" style="margin-top: 0.5rem;">
-        🖼️ <strong>pH trend graphic</strong><br>
-        <small>Replace with your image</small>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/trend_ph.png", use_container_width=True)
 
 with tab3:
     st.markdown('<div class="chart-container">', unsafe_allow_html=True)
     st.markdown('<div class="chart-title">💎 Total Dissolved Solids (ppm) — safe limit: 500 ppm</div>', unsafe_allow_html=True)
     st.line_chart(df.set_index("time")["tds"], height=300, use_container_width=True)
     st.markdown('</div>', unsafe_allow_html=True)
-    st.markdown("""
-    <div class="img-placeholder" style="margin-top: 0.5rem;">
-        🖼️ <strong>TDS trend graphic</strong><br>
-        <small>Replace with your image</small>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/trend_tds.png", use_container_width=True)
 
 with tab4:
     st.markdown('<div class="chart-container">', unsafe_allow_html=True)
     st.markdown('<div class="chart-title">🌡️ Temperature (°C) — safe limit: 35 °C</div>', unsafe_allow_html=True)
     st.line_chart(df.set_index("time")["temperature"], height=300, use_container_width=True)
     st.markdown('</div>', unsafe_allow_html=True)
-    st.markdown("""
-    <div class="img-placeholder" style="margin-top: 0.5rem;">
-        🖼️ <strong>Temperature trend graphic</strong><br>
-        <small>Replace with your image</small>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/trend_temperature.png", use_container_width=True)
 
 st.divider()
 
@@ -449,12 +424,7 @@ else:
 st.divider()
 
 # Bottom placeholder image
-st.markdown("""
-<div class="img-placeholder" style="margin-top: 1rem;">
-    🖼️ <strong>Additional insights graphic</strong><br>
-    <small>Replace with your image (e.g., alert timeline infographic)</small>
-</div>
-""", unsafe_allow_html=True)
+st.image("assets/alert_timeline.png", use_container_width=True)
 
 # Auto-refresh (if enabled)
 if st.session_state.get("auto_refresh"):

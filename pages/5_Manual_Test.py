@@ -297,7 +297,7 @@ with st.sidebar:
             <span style="color:white;font-size:22px;">💧</span>
         </div>
         <div>
-            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaGuard</div>
+            <div style="font-weight:800;font-size:1.4rem;color:#0D3B66;">AquaIntel;</div>
             <div style="font-size:0.7rem;color:#4FB3D9;">Smart Water Monitoring</div>
         </div>
     </div>
@@ -363,14 +363,7 @@ st.markdown("""
 # ╚══════════════════════════════════════════════════════════════════════════╝
 hero_img_col, _ = st.columns([2, 1])
 with hero_img_col:
-    st.markdown("""
-    <div class="img-placeholder" style="height:160px;display:flex;flex-direction:column;
-         align-items:center;justify-content:center;">
-        <div class="img-label">Hero Image · Slot 1</div>
-        <div style="font-size:2.5rem;margin:0.3rem 0;">🧪💧🔬</div>
-        <div class="img-hint">st.image("assets/manual_test_hero.jpg", use_container_width=True)</div>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/manual_test_hero.png", use_container_width=True)
 
 # ── Presets section ───────────────────────────────────────────────────────────
 st.markdown("""
@@ -424,13 +417,7 @@ with col1:
     # ║  Replace with: st.image("assets/sensor_diagram.png",                   ║
     # ║                          use_container_width=True)                      ║
     # ╚══════════════════════════════════════════════════════════════════════════╝
-    st.markdown("""
-    <div class="img-placeholder" style="margin-bottom:1rem;">
-        <div class="img-label">Sensor Diagram · Slot 2</div>
-        <div style="font-size:1.6rem;">📡⚗️🌡️</div>
-        <div class="img-hint">st.image("assets/sensor_diagram.png", use_container_width=True)</div>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/sensor_diagram.png", use_container_width=True)
 
     turbidity   = st.slider("💧 Turbidity (NTU)",   0.0,   50.0, float(pv.get("turbidity",   3.9)),  step=0.1)
     ph          = st.slider("🔬 pH",                0.0,   14.0, float(pv.get("ph",          7.0)),  step=0.1)
@@ -445,13 +432,7 @@ with col2:
     # ║  Replace with: st.image("assets/lab_test.png",                         ║
     # ║                          use_container_width=True)                      ║
     # ╚══════════════════════════════════════════════════════════════════════════╝
-    st.markdown("""
-    <div class="img-placeholder" style="margin-bottom:1rem;">
-        <div class="img-label">Lab Photo · Slot 3</div>
-        <div style="font-size:1.6rem;">🧪🏭☣️</div>
-        <div class="img-hint">st.image("assets/lab_test.png", use_container_width=True)</div>
-    </div>
-    """, unsafe_allow_html=True)
+    st.image("assets/lab_test.png", use_container_width=True)
 
     do_val   = st.slider("🫧 Dissolved Oxygen (mg/L)", 0.0, 15.0,  float(pv.get("do",      7.0)),  step=0.1)
     bod      = st.slider("🦠 BOD (mg/L)",              0.0, 30.0,  float(pv.get("bod",     3.0)),  step=0.1)
@@ -573,13 +554,7 @@ if run:
         # ║  Replace with: st.image("assets/anomaly_chart.png",                   ║
         # ║                          use_container_width=True)                      ║
         # ╚══════════════════════════════════════════════════════════════════════════╝
-        st.markdown("""
-        <div class="img-placeholder" style="margin-top:1rem;">
-            <div class="img-label">Anomaly Visual · Slot 4</div>
-            <div style="font-size:1.4rem;">📉🔎</div>
-            <div class="img-hint">st.image("assets/anomaly_chart.png", use_container_width=True)</div>
-        </div>
-        """, unsafe_allow_html=True)
+        st.image("assets/anomaly_chart.png", use_container_width=True)
 
         st.markdown('</div>', unsafe_allow_html=True)
 
@@ -690,13 +665,7 @@ if run:
         # ║  Replace with: st.image("assets/treatment_process.png",               ║
         # ║                          use_container_width=True)                      ║
         # ╚══════════════════════════════════════════════════════════════════════════╝
-        st.markdown("""
-        <div class="img-placeholder" style="margin-top:1rem;">
-            <div class="img-label">Treatment Process · Slot 5</div>
-            <div style="font-size:1.4rem;">🏭💊🌿</div>
-            <div class="img-hint">st.image("assets/treatment_process.png", use_container_width=True)</div>
-        </div>
-        """, unsafe_allow_html=True)
+        st.image("assets/treatment_process.png", use_container_width=True)
 
         st.markdown('</div>', unsafe_allow_html=True)
 

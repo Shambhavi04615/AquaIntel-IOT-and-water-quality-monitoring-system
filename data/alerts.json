@@ -1,235 +1,4501 @@
 [
   {
-    "timestamp": "2026-04-21 14:16:21",
+    "timestamp": "2026-06-01 11:42:22",
     "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 166.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:16:21",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 209.0,
-    "message": "Turbidity rising \u2014 predicted to reach 209.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:16:57",
-    "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 383.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:16:57",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 572.0,
-    "message": "Turbidity rising \u2014 predicted to reach 572.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:17:32",
-    "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 366.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:17:32",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 363.0,
-    "message": "Turbidity rising \u2014 predicted to reach 363.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:18:07",
-    "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 380.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:18:07",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 394.0,
-    "message": "Turbidity rising \u2014 predicted to reach 394.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:18:42",
-    "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 209.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-21 14:18:42",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 38.0,
-    "message": "Turbidity rising \u2014 predicted to reach 38.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-22 18:01:54",
-    "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 371.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-22 18:01:54",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 391.0,
-    "message": "Turbidity rising \u2014 predicted to reach 391.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-22 18:02:28",
-    "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 371.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-22 18:02:28",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 391.0,
-    "message": "Turbidity rising \u2014 predicted to reach 391.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-22 18:03:02",
-    "type": "Threshold",
-    "parameter": "turbidity",
-    "value": 209.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-22 18:03:02",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 235.0,
-    "message": "Turbidity rising \u2014 predicted to reach 235.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-04-22 18:07:13",
-    "type": "Prediction",
-    "parameter": "turbidity",
-    "value": 6.0,
-    "message": "Turbidity rising \u2014 predicted to reach 6.0 NTU",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-05-21 16:22:13",
-    "type": "Threshold",
-    "parameter": "turbidity",
+    "parameter": "TDS",
     "value": 1000.0,
-    "message": "High turbidity \u2014 water may be unsafe to drink",
-    "severity": "High",
-    "status": "Active"
-  },
-  {
-    "timestamp": "2026-05-21 16:22:13",
-    "type": "Threshold",
-    "parameter": "pH",
-    "value": 0.55,
-    "message": "pH too low (0.6) \u2014 acidic water detected",
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
     "severity": "Medium",
     "status": "Active"
   },
   {
-    "timestamp": "2026-05-21 16:22:13",
+    "timestamp": "2026-06-01 11:42:22",
     "type": "Prediction",
     "parameter": "turbidity",
-    "value": 1000.0,
-    "message": "Turbidity rising \u2014 predicted to reach 1000.0 NTU",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
     "severity": "High",
     "status": "Active"
   },
   {
-    "timestamp": "2026-05-21 16:22:48",
+    "timestamp": "2026-06-01 11:42:58",
     "type": "Threshold",
     "parameter": "turbidity",
-    "value": 1000.0,
+    "value": 34.0,
     "message": "High turbidity \u2014 water may be unsafe to drink",
     "severity": "High",
     "status": "Active"
   },
   {
-    "timestamp": "2026-05-21 16:22:48",
+    "timestamp": "2026-06-01 11:42:58",
     "type": "Threshold",
     "parameter": "pH",
-    "value": 0.55,
-    "message": "pH too low (0.6) \u2014 acidic water detected",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
     "severity": "Medium",
     "status": "Active"
   },
   {
-    "timestamp": "2026-05-21 16:22:48",
+    "timestamp": "2026-06-01 11:42:58",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-01 11:42:58",
     "type": "Prediction",
     "parameter": "turbidity",
-    "value": 1000.0,
-    "message": "Turbidity rising \u2014 predicted to reach 1000.0 NTU",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
     "severity": "High",
     "status": "Active"
   },
   {
-    "timestamp": "2026-05-21 16:23:22",
+    "timestamp": "2026-06-01 11:43:33",
     "type": "Threshold",
     "parameter": "turbidity",
-    "value": 1000.0,
+    "value": 34.0,
     "message": "High turbidity \u2014 water may be unsafe to drink",
     "severity": "High",
     "status": "Active"
   },
   {
-    "timestamp": "2026-05-21 16:23:22",
+    "timestamp": "2026-06-01 11:43:33",
     "type": "Threshold",
     "parameter": "pH",
-    "value": 0.55,
-    "message": "pH too low (0.6) \u2014 acidic water detected",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
     "severity": "Medium",
     "status": "Active"
   },
   {
-    "timestamp": "2026-05-21 16:23:22",
+    "timestamp": "2026-06-01 11:43:33",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-01 11:43:33",
     "type": "Prediction",
     "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-01 11:44:07",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-01 11:44:07",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-01 11:44:07",
+    "type": "Threshold",
+    "parameter": "TDS",
     "value": 1000.0,
-    "message": "Turbidity rising \u2014 predicted to reach 1000.0 NTU",
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-01 11:44:07",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:05:56",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:05:56",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:05:56",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:05:56",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:06:41",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:06:41",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:06:41",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:06:41",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:14",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:14",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:14",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:14",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:47",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:47",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:47",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:07:47",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:21",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:21",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:21",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:21",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:54",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:54",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:54",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:08:54",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:09:28",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:09:28",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:09:28",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:09:28",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:01",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:01",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:01",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:01",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:34",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:34",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:34",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:10:34",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:08",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:08",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:08",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:08",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:41",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:41",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:41",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:11:41",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:21",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:21",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:21",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:21",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:54",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:54",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:54",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:24:54",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:25:27",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:25:27",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:25:27",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:25:27",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:00",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:00",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:00",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:00",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:34",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:34",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:34",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:26:34",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:07",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:07",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:07",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:07",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:40",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:40",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:40",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:27:40",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:14",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:14",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:14",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:14",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:47",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:47",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:47",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:28:47",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:21",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:21",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:21",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:21",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:54",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:54",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:54",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:29:54",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:30:27",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:30:27",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:30:27",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:30:27",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:01",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:01",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:01",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:01",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:34",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:34",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:34",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:31:34",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:07",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:07",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:07",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:07",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:40",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:40",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:40",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:32:40",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:14",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:14",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:14",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:14",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:47",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:47",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:47",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:33:47",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:20",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:20",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:20",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:20",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:54",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:54",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:54",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:34:54",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:35:27",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:35:27",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:35:27",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:35:27",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:00",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:00",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:00",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:00",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:33",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:33",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:33",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:36:33",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:07",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:07",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:07",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:07",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:40",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:40",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:40",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:37:40",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:13",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:13",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:13",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:13",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:46",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:46",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:46",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:38:46",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:19",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:19",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:19",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:19",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:53",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:53",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:53",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:39:53",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:26",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:26",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:26",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:26",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:59",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:59",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:59",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:40:59",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:41:32",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:41:32",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:41:32",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:41:32",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:06",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:06",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:06",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:06",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:39",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:39",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:39",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:42:39",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:12",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:12",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:12",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:12",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:45",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:45",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:45",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:43:45",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:19",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:19",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:19",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:19",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:52",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:52",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:52",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:44:52",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:45:37",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:45:37",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:45:37",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:45:37",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:10",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:10",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:10",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:10",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:43",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:43",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:43",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:46:43",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:16",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:16",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:16",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:16",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:50",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:50",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:50",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:47:50",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:23",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:23",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:23",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:23",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:56",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:56",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:56",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:48:56",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:49:29",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:49:29",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:49:29",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:49:29",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:02",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:02",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:02",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:02",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:36",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:36",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:36",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:50:36",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:09",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:09",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:09",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:09",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:42",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:42",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:42",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:51:42",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:15",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:15",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:15",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:15",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:49",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:49",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:49",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:52:49",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:22",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:22",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:22",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:22",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:55",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:55",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:55",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:53:55",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:22",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:22",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:22",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:22",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:29",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:29",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:29",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:29",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:55",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:55",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:55",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:54:55",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:02",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:02",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:02",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:02",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:28",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:28",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:28",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:28",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:35",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:35",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:35",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:55:35",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:01",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:01",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:01",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:01",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:09",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:09",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:09",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:09",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:35",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:35",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:35",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:35",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:42",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:42",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:42",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:56:42",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:08",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:08",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:08",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:08",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:15",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:15",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:15",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:15",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:41",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:41",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:41",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:41",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:48",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:48",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:48",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:57:48",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:15",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:15",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:15",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:15",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:21",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:21",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:21",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:21",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:48",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:48",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:48",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:48",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:55",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:55",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:55",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:58:55",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:21",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:21",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:21",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:21",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:28",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:28",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:28",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-02 19:59:28",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:21:48",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:21:48",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:21:48",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:21:48",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:22:29",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:22:29",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:22:29",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:22:29",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:23:01",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:23:01",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:23:01",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:23:01",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:23:43",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:23:43",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:23:43",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:24:24",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:24:24",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:24:24",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:05",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:05",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:05",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:05",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:38",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:38",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:38",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:25:38",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:10",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:10",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:10",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:10",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:43",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:43",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:43",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:26:43",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:16",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:16",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:16",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:16",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:49",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:49",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:49",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:27:49",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:35",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:35",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:35",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:35",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:46",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:46",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:46",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:29:46",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:10",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:10",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:10",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:10",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:20",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:20",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:20",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:20",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:44",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:44",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:44",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:44",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:54",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:54",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:54",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:30:54",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:18",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:18",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:18",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:18",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:29",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:29",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:29",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:29",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:52",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:52",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:52",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:31:52",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:03",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:03",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:03",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:03",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:26",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:26",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:26",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:26",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:37",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:37",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:37",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:32:37",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:01",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:01",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:01",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:01",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:11",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:11",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:11",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:11",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:35",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:35",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:35",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:35",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:45",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:45",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:45",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:33:45",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:09",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:09",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:09",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:09",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:20",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:20",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:20",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:20",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:43",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:43",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:43",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:43",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:54",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:54",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:54",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:34:54",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:17",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:17",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:17",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:17",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:28",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:28",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:28",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:28",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:51",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:51",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:51",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:35:51",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:36:02",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:36:02",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:36:02",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:36:02",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:32",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:32",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:32",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:32",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:34",
+    "type": "Threshold",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "High turbidity \u2014 water may be unsafe to drink",
+    "severity": "High",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:34",
+    "type": "Threshold",
+    "parameter": "pH",
+    "value": 37.6,
+    "message": "pH too high (37.6) \u2014 alkaline water detected",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:34",
+    "type": "Threshold",
+    "parameter": "TDS",
+    "value": 1000.0,
+    "message": "High dissolved solids (TDS) \u2014 check filtration",
+    "severity": "Medium",
+    "status": "Active"
+  },
+  {
+    "timestamp": "2026-06-05 10:43:34",
+    "type": "Prediction",
+    "parameter": "turbidity",
+    "value": 34.0,
+    "message": "Turbidity rising \u2014 predicted to reach 34.0 NTU",
     "severity": "High",
     "status": "Active"
   }

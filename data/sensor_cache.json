@@ -1,9 +1,9 @@
 {
-  "turbidity": 1000.0,
-  "ph": 0.55,
-  "tds": 13.7,
-  "temperature": 25.0,
-  "timestamp": "2026-05-21T10:51:46Z",
+  "turbidity": 34.0,
+  "ph": 37.6,
+  "tds": 1000.0,
+  "temperature": 0.37,
+  "timestamp": "2026-05-22T07:35:42Z",
   "source": "thingspeak",
-  "cached_at": "2026-05-21 16:46:30"
+  "cached_at": "2026-06-05 10:43:31"
 }
